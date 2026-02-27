@@ -7,5 +7,7 @@ DB_NAME     = "swasthya_guard"
 DB_PORT     = 3306
 
 
-AI_API_KEY  = "your_ai_api_key_here"  
-AI_MODEL    = "gpt-4-turbo"          
+import os
+
+AI_API_KEY = os.getenv("AI_API_KEY")
+AI_MODEL = "gpt-4.1-mini"
