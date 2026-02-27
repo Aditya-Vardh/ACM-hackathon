@@ -1,0 +1,41 @@
+hospital_id,hospital_name,district,state,total_claims,avg_claim_amount,total_billed,readmission_rate,procedure_diversity,package_upcoding_rate,duplicate_claims,empanelment_year
+H001,Apollo Hospitals Nagpur,Nagpur,Maharashtra,1420,48500,68870000,0.04,18,0.02,3,2018
+H002,Sunrise Medical Center,Lucknow,Uttar Pradesh,3850,92000,355700000,0.21,6,0.31,87,2019
+H003,City Care Hospital,Jaipur,Rajasthan,780,31200,24336000,0.03,22,0.01,1,2017
+H004,Medicare Plus,Patna,Bihar,2900,85000,246500000,0.18,5,0.28,64,2020
+H005,Fortis Health,Chennai,Tamil Nadu,1100,42000,46200000,0.05,20,0.03,4,2016
+H006,Shivam Surgical,Bhopal,Madhya Pradesh,4200,97500,409500000,0.25,4,0.38,112,2021
+H007,AIIMS Regional,Bhubaneswar,Odisha,650,29000,18850000,0.02,25,0.01,0,2015
+H008,Healing Touch,Ahmedabad,Gujarat,1800,55000,99000000,0.07,15,0.05,8,2018
+H009,Sadar Hospital,Ranchi,Jharkhand,3600,88000,316800000,0.22,4,0.33,95,2020
+H010,Max Superspecialty,Delhi,Delhi,1350,47000,63450000,0.04,21,0.02,2,2017
+H011,RuralCare Trust,Coimbatore,Tamil Nadu,490,28000,13720000,0.02,19,0.01,0,2016
+H012,Vivekananda Medical,Kolkata,West Bengal,2200,61000,134200000,0.09,13,0.07,11,2019
+H013,Krishna Nursing Home,Varanasi,Uttar Pradesh,4800,105000,504000000,0.28,3,0.45,142,2021
+H014,Sparsh Hospital,Bengaluru,Karnataka,920,38500,35420000,0.04,23,0.02,3,2017
+H015,Rajiv Gandhi District,Hyderabad,Telangana,560,30000,16800000,0.03,20,0.01,1,2015
+H016,Prime Health Hub,Indore,Madhya Pradesh,3100,79000,244900000,0.17,7,0.25,55,2020
+H017,Government General,Thiruvananthapuram,Kerala,410,27500,11275000,0.02,24,0.01,0,2014
+H018,Omkar Multispeciality,Pune,Maharashtra,2650,72000,190800000,0.13,9,0.11,22,2019
+H019,Saraswati Surgical,Agra,Uttar Pradesh,4100,98000,401800000,0.26,3,0.40,118,2021
+H020,District Hospital,Srinagar,Jammu & Kashmir,730,32000,23360000,0.04,18,0.02,2,2016
+H021,Narmada Health,Jabalpur,Madhya Pradesh,1650,53000,87450000,0.07,16,0.06,9,2018
+H022,Balaji Medical,Tirupati,Andhra Pradesh,2400,67000,160800000,0.11,10,0.09,18,2019
+H023,North Star Clinic,Guwahati,Assam,870,36500,31755000,0.05,19,0.03,5,2017
+H024,Himalayan Institute,Dehradun,Uttarakhand,530,29500,15635000,0.03,21,0.01,1,2016
+H025,Jeevan Jyoti,Raipur,Chhattisgarh,3750,91000,341250000,0.23,5,0.35,102,2020
+H026,GreenLeaf Hospital,Mysuru,Karnataka,1050,41000,43050000,0.05,22,0.02,4,2017
+H027,Kiran Medical,Surat,Gujarat,2100,64000,134400000,0.10,12,0.08,15,2018
+H028,Tribal Health Center,Nagpur,Maharashtra,380,26000,9880000,0.02,17,0.01,0,2015
+H029,Shekhawati Hospital,Sikar,Rajasthan,3300,84000,277200000,0.20,5,0.30,78,2021
+H030,Lifeline Super,Vizag,Andhra Pradesh,1480,49000,72520000,0.06,17,0.04,6,2018
+H031,Lotus Healthcare,Kanpur,Uttar Pradesh,4500,102000,459000000,0.27,3,0.42,130,2021
+H032,Sai Baba Hospital,Nashik,Maharashtra,1900,57000,108300000,0.08,14,0.06,12,2019
+H033,Amrita Institute,Kochi,Kerala,680,33000,22440000,0.03,23,0.01,1,2016
+H034,Meenakshi Health,Madurai,Tamil Nadu,2750,73000,200750000,0.14,9,0.12,25,2019
+H035,Birsa Munda Hospital,Dhanbad,Jharkhand,3900,94000,366600000,0.24,4,0.37,108,2020
+H036,Mahatma Medical,Aurangabad,Maharashtra,1250,45000,56250000,0.06,18,0.03,7,2017
+H037,Curewell Specialty,Ludhiana,Punjab,2050,63000,129150000,0.10,11,0.08,16,2018
+H038,Eastern Clinic,Imphal,Manipur,440,28500,12540000,0.03,16,0.02,1,2016
+H039,Desert Medical,Jodhpur,Rajasthan,1780,54000,96120000,0.07,15,0.05,10,2018
+H040,SilverLine Hospital,Bhopal,Madhya Pradesh,4300,99000,425700000,0.26,3,0.41,122,2021
